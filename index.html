@@ -1,211 +1,182 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BYDL — Build your dream lifestyle</title>
-<meta name="description" content="Describe the life you want. BYDL prices it in real monthly numbers and builds a step-by-step life plan to get there. Coming soon to the App Store.">
-<meta name="theme-color" content="#ffffff">
-<meta property="og:title" content="BYDL — Build your dream lifestyle">
-<meta property="og:description" content="Describe the life you want. BYDL prices it in real monthly numbers and builds a step-by-step life plan to get there.">
+<title>BYDL: See what the life you want costs</title>
+<meta name="description" content="Describe the life you want in 15 short questions. BYDL estimates what a month of it takes in the country you pick, sets a saving target and maps the way there. Now on the App Store for iPhone.">
+<meta name="theme-color" content="#121216">
+<meta name="apple-itunes-app" content="app-id=6819670355">
+<meta property="og:title" content="BYDL: See what the life you want costs">
+<meta property="og:description" content="Describe the life you want. BYDL estimates what a month of it takes and maps the way there. Now on the App Store.">
 <meta property="og:url" content="https://bydl.app/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://bydl.app/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="BYDL — Build your dream lifestyle">
-<meta name="twitter:description" content="Describe the life you want. BYDL prices it in real monthly numbers and builds a step-by-step life plan to get there.">
+<meta name="twitter:title" content="BYDL: See what the life you want costs">
+<meta name="twitter:description" content="Describe the life you want. BYDL estimates what a month of it takes and maps the way there. Now on the App Store.">
 <meta name="twitter:image" content="https://bydl.app/og-image.png">
 <link rel="canonical" href="https://bydl.app/">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="%23F857C1"/><stop offset=".55" stop-color="%23FF9280"/><stop offset="1" stop-color="%23FFD75E"/></linearGradient></defs><rect width="100" height="100" rx="26" fill="url(%23g)"/><text x="50" y="72" font-family="Poppins,Verdana,sans-serif" font-size="60" font-weight="700" fill="white" text-anchor="middle">b</text></svg>'>
-<!-- Fonts are served from this site, not loaded from Google: Latin + Latin Extended subsets of Plus Jakarta Sans and Poppins (wordmark); SIL Open Font License. Same type as the app. -->
+<link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" rx="22" fill="%23121216"/><path d="M24 56a26 26 0 0 1 52 0z" fill="%23E3CBA4"/><rect x="26" y="62" width="48" height="6" rx="3" fill="%23D3B68E"/><rect x="35" y="73" width="30" height="6" rx="3" fill="%23C4A27E"/></svg>'>
+<!-- Fonts are served from this site, the same two as the app: Host Grotesk and Manrope, both SIL Open Font License (licence files in /fonts). Nothing is loaded from other companies. -->
 <style>
-@font-face{font-family:'Plus Jakarta Sans';font-style:italic;font-weight:400 800;font-display:swap;src:url(/fonts/plus-jakarta-sans-italic-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
-@font-face{font-family:'Plus Jakarta Sans';font-style:italic;font-weight:400 800;font-display:swap;src:url(/fonts/plus-jakarta-sans-italic-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
-@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400 800;font-display:swap;src:url(/fonts/plus-jakarta-sans-normal-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
-@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400 800;font-display:swap;src:url(/fonts/plus-jakarta-sans-normal-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
-@font-face{font-family:'Poppins';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/poppins-normal-latin-ext-8.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
-@font-face{font-family:'Poppins';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/poppins-normal-latin-9.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
-</style>
-<style>
+@font-face{font-family:'Host Grotesk';font-weight:300 800;font-display:swap;src:url(/fonts/HostGrotesk.ttf) format('truetype')}
+@font-face{font-family:'Manrope';font-weight:200 800;font-display:swap;src:url(/fonts/Manrope.ttf) format('truetype')}
 :root{
-  --ink:#141118;--ink-2:#4C4655;--muted:#6B6575;
-  --paper:#FFFFFF;--tint:#F8F6F9;--line:rgba(20,17,24,.12);--line-soft:rgba(20,17,24,.07);
-  --pink:#F857C1;--coral:#FF9280;--sun:#FFD75E;
-  --grad:linear-gradient(100deg,#F857C1,#FF9280 55%,#FFD75E);
+  --night:#121216;--card:#18181D;--line:#2E2D34;
+  --cream:#EFE9E1;--soft:#C9C2BA;--muted:#A6A09A;--faint:#7E7A80;
+  --gold:#E3CBA4;--gold-deep:#B99470;
   --ease:cubic-bezier(.22,1,.36,1);
 }
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{background:var(--paper);color:var(--ink);font-family:'Plus Jakarta Sans',system-ui,sans-serif;line-height:1.6;
+html{scroll-behavior:smooth;scroll-padding-top:80px;background:var(--night)}
+body{background:var(--night);color:var(--cream);font-family:'Manrope',system-ui,sans-serif;font-size:17px;line-height:1.6;
   -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,.wm{font-family:'Host Grotesk','Manrope',system-ui,sans-serif}
 .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
 a{color:inherit}
-:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:6px}
-.skip{position:absolute;left:16px;top:-60px;z-index:100;background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px;font-weight:600;font-size:14px;text-decoration:none}
+img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:16px;top:-60px;z-index:100;background:var(--gold);color:var(--night);padding:10px 16px;border-radius:10px;font-weight:700;font-size:14px;text-decoration:none}
 .skip:focus{top:12px}
 
-.wm{font-family:'Poppins',sans-serif;font-weight:700;letter-spacing:-.045em;line-height:1;display:inline-block;
-  background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+/* brand */
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none}
+.mark{width:34px;height:23px;flex:none}
+.wm{font-weight:600;font-size:25px;letter-spacing:-.04em;line-height:1;color:var(--cream)}
 
-/* ---------- header ---------- */
-header{position:sticky;top:0;z-index:50;border-bottom:1px solid transparent;transition:background .3s var(--ease),border-color .3s var(--ease)}
-header.scrolled{background:rgba(255,255,255,.86);backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);border-bottom-color:var(--line-soft)}
-.nav{display:flex;align-items:center;gap:8px;height:68px}
-.brand{text-decoration:none;display:inline-flex;align-items:center;margin-right:auto}
-.brand .wm{font-size:26px}
-.nav a.l{padding:10px 14px;border-radius:100px;text-decoration:none;color:var(--ink-2);font-size:14px;font-weight:500;transition:background .18s var(--ease),color .18s var(--ease)}
-.nav a.l:hover{background:rgba(20,17,24,.05);color:var(--ink)}
-.nav a.cta-s{padding:11px 20px;background:var(--ink);color:#fff;font-weight:600;font-size:14px;border-radius:100px;text-decoration:none;margin-left:6px;transition:background .18s var(--ease)}
-.nav a.cta-s:hover{background:#2D2735}
-@media(max-width:720px){.nav a.l{display:none}}
+/* header */
+header{position:sticky;top:0;z-index:50;background:var(--night);border-bottom:1px solid transparent;transition:border-color .25s var(--ease)}
+header.scrolled{border-bottom-color:var(--line)}
+.nav{display:flex;align-items:center;gap:6px;height:68px}
+.nav .brand{margin-right:auto}
+.nav a.l{padding:10px 14px;border-radius:100px;text-decoration:none;color:var(--muted);font-size:15px;font-weight:600;transition:color .18s var(--ease)}
+.nav a.l:hover{color:var(--cream)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:100px;
+  background:var(--gold);color:var(--night);font-weight:700;font-size:16px;text-decoration:none;transition:background .18s var(--ease)}
+.btn:hover{background:#EEDCBD}
+.btn svg{width:18px;height:18px;flex:none}
+.nav .btn{min-height:42px;padding:0 20px;font-size:14.5px;margin-left:8px}
+@media(max-width:760px){.nav a.l{display:none}}
 
-/* ---------- hero ---------- */
-.hero{padding:44px 0 84px}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.92fr);gap:64px;align-items:center}
-h1{font-weight:800;font-size:clamp(38px,6.1vw,72px);line-height:1.02;letter-spacing:-.045em;max-width:12.5ch}
-.lede{margin-top:24px;color:var(--ink-2);font-size:clamp(16px,2vw,18.5px);line-height:1.6;max-width:44ch}
-.hint{margin-top:18px;color:var(--ink);font-size:15px;font-weight:600}
-.badges{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
-.badge{display:inline-flex;align-items:center;gap:12px;padding:12px 22px 12px 18px;border-radius:14px;background:#3A3442;color:#fff;cursor:default}
-.badge .t{text-align:left;line-height:1.15}
-.badge .t small{display:block;font-size:11px;letter-spacing:.02em;opacity:.78;font-weight:500}
-.badge .t b{font-size:17px;font-weight:600;letter-spacing:-.02em}
-.badge-note{margin-top:14px;font-size:13px;color:var(--muted);font-weight:500}
-
-/* sunrise panel + receipt: the one memorable thing */
-.sunrise{position:relative;border-radius:34px;padding:34px 30px 0;overflow:hidden;isolation:isolate;
-  background:linear-gradient(180deg,#F857C1 0%,#FF8F86 52%,#FFD75E 100%);min-height:560px}
-.sunrise::before{content:"";position:absolute;z-index:-1;left:50%;bottom:-210px;width:560px;height:560px;transform:translateX(-50%);border-radius:50%;
-  background:radial-gradient(circle,#FFF4C2 0%,#FFE98A 38%,rgba(255,215,94,0) 70%)}
-.sunrise::after{content:"";position:absolute;z-index:-1;left:0;right:0;bottom:0;height:34px;background:rgba(20,17,24,.14)}
-.places{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
-.place{appearance:none;border:1.5px solid rgba(255,255,255,.85);background:rgba(255,255,255,.18);color:#fff;font:inherit;font-size:14px;font-weight:700;
-  padding:10px 18px;min-height:44px;border-radius:100px;cursor:pointer;transition:background .18s var(--ease),color .18s var(--ease),transform .12s var(--ease)}
-.place:hover{background:rgba(255,255,255,.34)}
-.place:active{transform:scale(.96)}
-.place[aria-selected="true"]{background:#fff;color:var(--ink);border-color:#fff}
-.place:focus-visible{outline-color:#fff}
-
-.slip{position:relative;background:#fff;border-radius:18px 18px 0 0;padding:26px 26px 40px;color:var(--ink);
-  box-shadow:0 24px 50px rgba(120,20,70,.28)}
-.slip::after{content:"";position:absolute;left:0;right:0;bottom:-9px;height:10px;background:
-  linear-gradient(135deg,#fff 50%,transparent 50%) 0 0/14px 10px repeat-x,
-  linear-gradient(225deg,#fff 50%,transparent 50%) 0 0/14px 10px repeat-x}
-.slip-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-bottom:14px;border-bottom:1.5px dashed var(--line)}
-.slip-head b{font-size:17px;font-weight:700;letter-spacing:-.025em}
-.slip-head span{font-size:12.5px;color:var(--muted);font-weight:600}
-.lines{list-style:none;padding:8px 0 4px}
-.lines li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:9px 0;font-size:15px;color:var(--ink-2);font-weight:500}
-.lines li b{color:var(--ink);font-weight:700;font-variant-numeric:tabular-nums}
-.sum{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-top:14px;margin-top:6px;border-top:1.5px dashed var(--line)}
-.sum span{font-size:14px;font-weight:700}
-.sum b{font-size:clamp(34px,4.6vw,44px);font-weight:800;letter-spacing:-.045em;font-variant-numeric:tabular-nums;line-height:1;
-  background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.sample{margin-top:14px;font-size:12.5px;line-height:1.5;color:var(--muted);font-weight:500}
-
-@media(prefers-reduced-motion:no-preference){
-  .lines li,.sum,.slip-head{animation:tick .55s var(--ease) both;animation-delay:calc(var(--i,0)*80ms + 250ms)}
-  @keyframes tick{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-}
+/* hero */
+.hero{padding:56px 0 104px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:72px;align-items:center}
+.eyebrow{display:inline-block;color:var(--gold);font-size:14.5px;font-weight:700;margin-bottom:22px}
+h1{font-weight:560;font-size:clamp(44px,6.6vw,82px);line-height:1.0;letter-spacing:-.045em;max-width:11ch}
+h1 em,h2 em{font-style:normal;color:var(--gold)}
+.lede{margin-top:26px;color:var(--soft);font-size:clamp(17px,2vw,19.5px);line-height:1.6;max-width:44ch}
+.cta-row{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:36px}
+.cta-note{color:var(--muted);font-size:14.5px;font-weight:600}
+.phone{border-radius:46px;overflow:hidden;border:1.5px solid #3A3941;background:var(--card)}
+.phone img{width:100%}
+.hero .phone{max-width:380px;margin-left:auto}
+.caption{margin-top:16px;color:var(--faint);font-size:13px;font-weight:500;max-width:380px;margin-left:auto}
 @media(max-width:900px){
-  .hero{padding-top:28px}
-  .hero-grid{grid-template-columns:1fr;gap:44px}
-  h1{max-width:14ch}
-  .sunrise{min-height:0;padding:26px 18px 0}
+  .hero{padding:28px 0 80px}
+  .hero-grid{grid-template-columns:1fr;gap:52px}
+  .hero .phone,.caption{margin-left:0}
+  .hero .phone{max-width:320px}
 }
 
-/* ---------- sections ---------- */
-section{padding:96px 0}
-h2{font-weight:800;font-size:clamp(28px,4vw,44px);line-height:1.08;letter-spacing:-.04em;max-width:18ch}
-.sec-sub{margin-top:16px;color:var(--ink-2);font-size:17px;max-width:48ch}
+/* sections */
+section{padding:104px 0;border-top:1px solid var(--line)}
+h2{font-weight:560;font-size:clamp(32px,4.4vw,52px);line-height:1.04;letter-spacing:-.04em;max-width:16ch}
+.sec-sub{margin-top:18px;color:var(--soft);font-size:18px;max-width:50ch}
 
-/* how it works: a real sequence, so it is numbered and joined */
-.steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:56px;position:relative}
-.steps::before{content:"";position:absolute;left:19px;right:19px;top:19px;height:2px;background:linear-gradient(90deg,var(--pink),var(--coral),var(--sun))}
-.steps li{position:relative;padding:0 32px 0 0}
-.steps .n{position:relative;width:40px;height:40px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:700;font-size:15px;
-  box-shadow:0 0 0 6px var(--paper)}
-.steps h3{margin-top:22px;font-size:22px;font-weight:700;letter-spacing:-.03em}
-.steps p{margin-top:8px;color:var(--ink-2);font-size:16px;max-width:30ch}
-@media(max-width:800px){
-  .steps{grid-template-columns:1fr;gap:34px}
-  .steps::before{left:19px;right:auto;top:19px;bottom:19px;width:2px;height:auto;background:linear-gradient(180deg,var(--pink),var(--coral),var(--sun))}
-  .steps li{padding:0 0 0 62px}
-  .steps .n{position:absolute;left:0;top:0}
-  .steps h3{margin-top:0;padding-top:7px}
+/* how it works: a real sequence, each step with its real screen */
+.steps{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px;margin-top:64px}
+.steps .n{display:block;font-family:'Host Grotesk',sans-serif;font-size:15px;font-weight:600;color:var(--gold);letter-spacing:.04em}
+.steps h3{margin-top:10px;font-size:26px;font-weight:560;letter-spacing:-.03em;line-height:1.15}
+.steps p{margin-top:10px;color:var(--muted);font-size:16.5px;max-width:30ch}
+.steps .phone{margin-top:30px;border-radius:38px;max-width:300px;aspect-ratio:9/14}
+.steps .phone img{height:100%;object-fit:cover;object-position:top}
+@media(max-width:860px){
+  .steps{grid-template-columns:1fr;gap:72px}
+  .steps .phone{max-width:280px}
 }
 
-/* what's inside: open list, no cards */
-.inside{background:var(--tint)}
-.feats{display:grid;grid-template-columns:repeat(2,1fr);gap:0 64px;margin-top:48px}
-.feat{display:grid;grid-template-columns:44px 1fr;gap:18px;padding:30px 0;border-top:1px solid var(--line)}
-.feat svg{width:30px;height:30px;color:var(--ink);margin-top:2px}
-.feat h3{font-size:20px;font-weight:700;letter-spacing:-.03em}
-.feat p{margin-top:6px;color:var(--ink-2);font-size:16px;max-width:38ch}
-@media(max-width:800px){.feats{grid-template-columns:1fr}}
+/* plans: a real comparison table */
+.table-wrap{margin-top:52px;overflow-x:auto}
+table{width:100%;min-width:560px;border-collapse:collapse;font-size:16.5px}
+th,td{text-align:left;padding:18px 20px 18px 0;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{font-family:'Host Grotesk',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.02em;color:var(--cream);padding-bottom:16px}
+thead th.prem{color:var(--gold)}
+tbody th{font-weight:600;color:var(--cream);width:44%}
+td{color:var(--faint)}
+td.yes{color:var(--cream);font-weight:600}
+.price-note{margin-top:26px;color:var(--muted);font-size:15.5px;max-width:64ch}
+.price-note a{color:var(--gold);font-weight:600;text-underline-offset:3px}
 
-/* privacy band */
-.private{background:var(--ink);color:#fff}
-.private h2{max-width:14ch}
-.private .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:start}
+/* privacy */
+.private{background:var(--card)}
+.private .grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:72px;align-items:start}
 .facts{list-style:none}
-.facts li{padding:20px 0;border-top:1px solid rgba(255,255,255,.18);font-size:17px;color:rgba(255,255,255,.9)}
-.facts li:last-child{border-bottom:1px solid rgba(255,255,255,.18)}
-.facts b{color:#fff;font-weight:700}
-.private .more{display:inline-block;margin-top:26px;color:#fff;font-weight:600;font-size:15px;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--coral)}
-.private .more:hover{text-decoration-color:#fff}
-.private :focus-visible{outline-color:#fff}
-@media(max-width:800px){.private .grid{grid-template-columns:1fr;gap:34px}}
+.facts li{padding:22px 0;border-top:1px solid var(--line);color:var(--soft);font-size:17px}
+.facts li:last-child{border-bottom:1px solid var(--line)}
+.facts b{color:var(--cream);font-weight:700}
+.more{display:inline-block;margin-top:28px;color:var(--gold);font-weight:700;font-size:16px;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1.5px}
+.more:hover{color:#EEDCBD}
+@media(max-width:860px){.private .grid{grid-template-columns:1fr;gap:36px}}
 
 /* faq */
-.faq{max-width:760px}
-.faq-list{margin-top:40px;border-bottom:1px solid var(--line)}
+.faq{max-width:780px}
+.faq-list{margin-top:44px;border-bottom:1px solid var(--line)}
 .faq details{border-top:1px solid var(--line)}
-.faq summary{list-style:none;cursor:pointer;padding:22px 0;font-weight:700;font-size:18px;letter-spacing:-.02em;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:44px}
+.faq summary{list-style:none;cursor:pointer;padding:24px 0;font-family:'Host Grotesk',sans-serif;font-weight:560;font-size:20px;letter-spacing:-.02em;
+  display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:44px}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"";flex:none;width:12px;height:12px;border-right:2.5px solid var(--ink);border-bottom:2.5px solid var(--ink);transform:rotate(45deg) translateY(-3px);transition:transform .25s var(--ease)}
+.faq summary::after{content:"";flex:none;width:11px;height:11px;border-right:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(45deg) translateY(-3px);transition:transform .25s var(--ease)}
 .faq details[open] summary::after{transform:rotate(-135deg) translateY(-3px)}
-.faq details p{padding:0 40px 14px 0;color:var(--ink-2);font-size:16px;line-height:1.65}
-.faq details p:last-child{padding-bottom:24px}
-.faq details a{font-weight:600;text-decoration-color:var(--coral);text-underline-offset:3px}
+.faq details p{padding:0 40px 14px 0;color:var(--soft);font-size:16.5px;line-height:1.65}
+.faq details p:last-child{padding-bottom:26px}
+.faq details a{color:var(--gold);font-weight:600;text-underline-offset:3px}
 
 /* legal list */
-.docs{margin-top:40px;display:grid;grid-template-columns:repeat(2,1fr);gap:0 64px;max-width:900px}
-.docs a{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:18px 0;border-top:1px solid var(--line);text-decoration:none;min-height:44px;transition:padding-left .2s var(--ease)}
-.docs a:hover{padding-left:8px}
-.docs a b{font-weight:700;font-size:17px;letter-spacing:-.02em}
-.docs a span{color:var(--muted);font-size:14px;font-weight:500;text-align:right}
+.docs{margin-top:44px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 64px;max-width:920px}
+.docs a{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:20px 0;border-top:1px solid var(--line);text-decoration:none;min-height:44px}
+.docs a b{font-family:'Host Grotesk',sans-serif;font-weight:560;font-size:19px;letter-spacing:-.02em;transition:color .18s var(--ease)}
+.docs a:hover b{color:var(--gold)}
+.docs a span{color:var(--faint);font-size:14px;font-weight:600;text-align:right}
 @media(max-width:700px){.docs{grid-template-columns:1fr}.docs a span{display:none}}
 
 /* closing */
-.closing{background:var(--tint)}
-.closing .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:64px;align-items:center}
-.mail{display:inline-block;margin-top:22px;font-weight:700;font-size:clamp(20px,2.6vw,26px);letter-spacing:-.03em;text-decoration:none;border-bottom:3px solid var(--coral);padding-bottom:2px}
-.mail:hover{border-bottom-color:var(--ink)}
-.closing .small{margin-top:14px;color:var(--ink-2);font-size:15px}
-@media(max-width:800px){.closing .grid{grid-template-columns:1fr;gap:30px}}
+.closing .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:72px;align-items:end}
+.mail{display:inline-block;margin-top:26px;font-family:'Host Grotesk',sans-serif;font-weight:560;font-size:clamp(22px,2.8vw,30px);letter-spacing:-.03em;
+  text-decoration:none;color:var(--gold);border-bottom:2px solid var(--gold-deep);padding-bottom:3px}
+.mail:hover{border-bottom-color:var(--gold)}
+.get-box p{color:var(--soft);font-size:17px;margin-bottom:22px;max-width:36ch}
+@media(max-width:860px){.closing .grid{grid-template-columns:1fr;gap:44px}}
 
 /* footer */
-footer{padding:56px 0 48px}
-.f-top{display:flex;gap:40px;flex-wrap:wrap;justify-content:space-between}
-.f-brand .wm{font-size:30px}
-.f-brand p{margin-top:14px;color:var(--muted);font-size:14.5px;max-width:30ch}
-.f-cols{display:flex;gap:56px;flex-wrap:wrap}
-.f-col b{display:block;font-size:14px;font-weight:700;margin-bottom:12px}
-.f-col a{display:block;color:var(--ink-2);font-size:14.5px;text-decoration:none;padding:5px 0;font-weight:500}
-.f-col a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
-.f-bot{margin-top:40px;padding-top:22px;border-top:1px solid var(--line-soft);display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap;color:var(--muted);font-size:13px;font-weight:500}
+footer{padding:60px 0 52px;border-top:1px solid var(--line)}
+.f-top{display:flex;gap:44px;flex-wrap:wrap;justify-content:space-between}
+.f-brand p{margin-top:16px;color:var(--muted);font-size:15px;max-width:30ch}
+.f-cols{display:flex;gap:60px;flex-wrap:wrap}
+.f-col b{display:block;font-size:14px;font-weight:700;margin-bottom:12px;color:var(--cream)}
+.f-col a{display:block;color:var(--muted);font-size:15px;text-decoration:none;padding:5px 0;font-weight:500}
+.f-col a:hover{color:var(--cream);text-decoration:underline;text-underline-offset:3px}
+.credits{margin-top:44px;color:var(--faint);font-size:12.5px;line-height:1.6;max-width:90ch}
+.f-bot{margin-top:22px;padding-top:22px;border-top:1px solid var(--line);display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap;color:var(--faint);font-size:13.5px;font-weight:500}
 </style></head><body>
 <a class="skip" href="#main">Skip to content</a>
 
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E9CF"/><stop offset=".55" stop-color="#E3CBA4"/><stop offset="1" stop-color="#B99470"/></linearGradient>
+    <symbol id="mark" viewBox="0 0 60 40"><path d="M6 22a24 24 0 0 1 48 0z" fill="url(#sun)"/><rect x="8" y="27" width="44" height="5" rx="2.5" fill="#D3B68E"/><rect x="17" y="35" width="26" height="5" rx="2.5" fill="#C4A27E"/></symbol>
+    <symbol id="apple" viewBox="0 0 24 24"><path fill="currentColor" d="M17.05 12.54c.02-2.3 1.88-3.4 1.96-3.45-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.83-.81-3-.79-1.55.02-2.97.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.75 2.97-.75s1.78.75 3 .72c1.24-.02 2.02-1.12 2.78-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.41-3.65zM14.8 5.7c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.67-1.09 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.27z"/></symbol>
+  </defs>
+</svg>
+
 <header>
   <div class="wrap nav">
-    <a class="brand" href="./" aria-label="BYDL home"><span class="wm">bydl.</span></a>
+    <a class="brand" href="./" aria-label="BYDL home"><svg class="mark" aria-hidden="true"><use href="#mark"/></svg><span class="wm">bydl</span></a>
     <a class="l" href="#how">How it works</a>
+    <a class="l" href="#plans">Plans</a>
     <a class="l" href="#faq">FAQ</a>
-    <a class="l" href="legal/">Legal</a>
-    <a class="cta-s" href="#get">Get the app</a>
+    <a class="btn" href="https://apps.apple.com/app/id6819670355">App Store</a>
   </div>
 </header>
 
@@ -213,141 +184,123 @@ footer{padding:56px 0 48px}
 <div class="hero">
   <div class="wrap hero-grid">
     <div>
-      <h1>Describe the life you want. See what it costs.</h1>
-      <p class="lede">BYDL turns a country, a home, a car and a daily rhythm into a real monthly number, then builds a step-by-step life plan to get there.</p>
-      <p class="hint">Pick a city in the sample plan and watch the number change.</p>
-
-      <div class="badges" id="get">
-        <span class="badge" role="img" aria-label="App Store, coming soon">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M17.05 12.54c.02-2.3 1.88-3.4 1.96-3.45-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.83-.81-3-.79-1.55.02-2.97.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.75 2.97-.75s1.78.75 3 .72c1.24-.02 2.02-1.12 2.78-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.41-3.65zM14.8 5.7c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.67-1.09 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.27z"/></svg>
-          <span class="t"><small>Coming soon on the</small><b>App Store</b></span>
-        </span>
+      <span class="eyebrow">Now on the App Store for iPhone</span>
+      <h1>See what the life you want <em>costs.</em></h1>
+      <p class="lede">Fifteen short questions about the life you are working toward. BYDL estimates what a month of it takes in the country you pick, sets a monthly saving target and maps the way there.</p>
+      <div class="cta-row">
+        <a class="btn" href="https://apps.apple.com/app/id6819670355"><svg aria-hidden="true"><use href="#apple"/></svg>Get BYDL on the App Store</a>
+        <span class="cta-note">About two minutes. No account.</span>
       </div>
-      <p class="badge-note">Not released yet. The store links go live on launch day.</p>
     </div>
-
-    <div class="sunrise">
-      <div class="places" role="tablist" aria-label="Sample city">
-        <button class="place" role="tab" id="t-lisbon" aria-selected="true" data-city="lisbon">Lisbon</button>
-        <button class="place" role="tab" id="t-bali" aria-selected="false" data-city="bali" tabindex="-1">Bali</button>
-        <button class="place" role="tab" id="t-mexico" aria-selected="false" data-city="mexico" tabindex="-1">Mexico City</button>
-      </div>
-      <div class="slip" role="tabpanel" aria-labelledby="t-lisbon" id="slip">
-        <div class="slip-head" style="--i:0"><b id="slipTitle">Lisbon, by the water</b><span>per month</span></div>
-        <ul class="lines" id="lines">
-          <li style="--i:1"><span>Home</span><b data-k="home">$0</b></li>
-          <li style="--i:2"><span>Getting around</span><b data-k="move">$0</b></li>
-          <li style="--i:3"><span>Food</span><b data-k="food">$0</b></li>
-          <li style="--i:4"><span>Clothes</span><b data-k="style">$0</b></li>
-          <li style="--i:5"><span>Everything else</span><b data-k="rest">$0</b></li>
-        </ul>
-        <div class="sum" style="--i:6"><span>Total each month</span><b id="total" aria-live="polite">$0</b></div>
-        <p class="sample">Sample plan with made-up numbers, only to show how the screen looks. Not a quote and not a real estimate.</p>
-      </div>
+    <div>
+      <div class="phone"><img src="img/04-result.jpg" width="640" height="1391" alt="BYDL result screen: a plan called Lisbon by the water, with a monthly estimate of 4,602 dollars." fetchpriority="high"></div>
+      <p class="caption">A sample plan in the app. Every figure in BYDL is an estimate, not a quote.</p>
     </div>
   </div>
 </div>
 
 <section id="how">
   <div class="wrap">
-    <h2>Three steps, no spreadsheets</h2>
-    <p class="sec-sub">You answer a few honest questions. BYDL does the arithmetic and turns it into something you can act on.</p>
+    <h2>From a picture in your head to <em>a plan.</em></h2>
+    <p class="sec-sub">No spreadsheets. You answer, BYDL does the arithmetic and turns it into something you can act on.</p>
     <ol class="steps">
       <li>
-        <span class="n">1</span>
-        <h3>Describe it</h3>
-        <p>Where you would live, the kind of home, the car, how you dress, your daily rhythm, how often you travel.</p>
+        <span class="n">01</span>
+        <h3>Pick the place</h3>
+        <p>Choose from 117 countries. The same life can cost several times more in one country than in another.</p>
+        <div class="phone"><img src="img/02-country.jpg" width="640" height="1391" alt="Question screen: Where do you want to live? with photo tiles for Spain, Italy, France, Portugal and more." loading="lazy"></div>
       </li>
       <li>
-        <span class="n">2</span>
-        <h3>Price it</h3>
-        <p>An itemised monthly cost for that lifestyle in that place: rent, transport, food, clothes and the rest.</p>
+        <span class="n">02</span>
+        <h3>Describe the life</h3>
+        <p>Your home, the view outside, how you get around, what you wear, how you spend your days, how often you travel.</p>
+        <div class="phone"><img src="img/03-home-type.jpg" width="640" height="1391" alt="Question screen: What kind of home do you want? with options from a small bright flat to a big estate." loading="lazy"></div>
       </li>
       <li>
-        <span class="n">3</span>
-        <h3>Get there</h3>
-        <p>A monthly saving target and a step-by-step life plan, from where you are now to the number on the screen.</p>
+        <span class="n">03</span>
+        <h3>Save toward it</h3>
+        <p>A monthly target set from your plan. Log what you put aside and what you spend, and keep a daily streak.</p>
+        <div class="phone"><img src="img/05-home.jpg" width="640" height="1391" alt="Home screen for a Portugal plan: 225 dollars put aside of a 450 dollar monthly target, with Put aside and Spent buttons." loading="lazy"></div>
       </li>
     </ol>
   </div>
 </section>
 
-<section class="inside">
+<section id="plans">
   <div class="wrap">
-    <h2>Built to be honest with you</h2>
-    <div class="feats">
-      <div class="feat">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></svg>
-        <div><h3>Over a hundred countries</h3><p>Pick from more than a hundred countries, grouped by region so you can browse rather than scroll.</p></div>
-      </div>
-      <div class="feat">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/></svg>
-        <div><h3>A daily log and a streak</h3><p>Record what you saved and what you spent. Watch the target move closer, day by day.</p></div>
-      </div>
-      <div class="feat">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 12h2M10 12h10M4 17h12M20 17h0"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="12" r="2"/><circle cx="18" cy="17" r="2"/></svg>
-        <div><h3>A lighter version of the same life</h3><p>If the number is out of reach, BYDL shows what to change to get within range, and what that saves you.</p></div>
-      </div>
-      <div class="feat">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="3"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg>
-        <div><h3>No accounts, no tracking</h3><p>No sign-in, no profile, no ad SDKs. Your answers generate one estimate and are not stored on our server afterwards.</p></div>
-      </div>
+    <h2>Start with one plan. <em>Go deeper</em> with Premium.</h2>
+    <p class="sec-sub">You can build your first plan and use the saving tools without a subscription.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">What you get</th><th scope="col">Without a subscription</th><th scope="col" class="prem">BYDL Premium</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">A plan and its estimated monthly total</th><td class="yes">One plan</td><td class="yes">Unlimited plans, side by side</td></tr>
+          <tr><th scope="row">Monthly saving target</th><td class="yes">Included</td><td class="yes">Included</td></tr>
+          <tr><th scope="row">Daily log, spending list and streak</th><td class="yes">Included</td><td class="yes">Included</td></tr>
+          <tr><th scope="row">Every line of the monthly estimate</th><td>Not included</td><td class="yes">Included</td></tr>
+          <tr><th scope="row">A lighter version of the same life, and what to change</th><td>Not included</td><td class="yes">Included</td></tr>
+          <tr><th scope="row">Your life plan: a step-by-step path and a checklist</th><td>Not included</td><td class="yes">Included</td></tr>
+          <tr><th scope="row">Spending tips written for your plan</th><td>Not included</td><td class="yes">Included</td></tr>
+        </tbody>
+      </table>
     </div>
+    <p class="price-note">Premium is an auto-renewing subscription, weekly, monthly or yearly. The App Store shows the exact price in your currency before you confirm. Cancel any time in your Apple Account settings, or in the app under You, Manage subscription. Details in the <a href="legal/#sub">Subscription Terms</a>.</p>
   </div>
 </section>
 
-<section class="private">
+<section class="private" id="privacy">
   <div class="wrap grid">
-    <h2>Your answers stay yours.</h2>
     <div>
-      <ul class="facts">
-        <li><b>No account.</b> BYDL never asks for your email, phone number or any Apple account identifier.</li>
-        <li><b>No ad SDKs, no tracking</b> across other apps or websites.</li>
-        <li><b>One request, nothing stored by us.</b> Your answers are sent once to build your estimate and are not stored on our server afterwards. The AI provider keeps them for up to 30 days.</li>
-      </ul>
+      <h2>Your answers <em>stay yours.</em></h2>
       <a class="more" href="legal/#privacy">Read the full Privacy Policy</a>
     </div>
+    <ul class="facts">
+      <li><b>No account.</b> BYDL never asks for your email, phone number or any Apple account identifier.</li>
+      <li><b>You decide on AI pricing.</b> Before the first estimate the app asks you. Say yes and your answers, never your name, go to an AI service that works out the costs. Say no and the app makes a rougher estimate on your phone.</li>
+      <li><b>Nothing kept on our server.</b> Your answers are used for one request and not stored afterwards. The AI provider may keep them for up to 30 days.</li>
+      <li><b>Your plans live on your phone</b> and in your own iCloud. You can delete everything in the app under You.</li>
+      <li><b>No ads, no analytics, no tracking</b> across other apps or websites.</li>
+    </ul>
   </div>
 </section>
 
-<section id="faq" class="faq-wrap">
+<section id="faq">
   <div class="wrap faq">
     <h2>Before you ask</h2>
     <div class="faq-list">
       <details>
         <summary>Is this financial advice?</summary>
-        <p>No. Every number in BYDL is an estimate: a starting point for your own planning, not a personal recommendation to save, spend, borrow, invest or move. BYDL is not a financial adviser and is not regulated as one. See the <a href="legal/#disclaimer">Financial Disclaimer</a>.</p>
+        <p>No. Every number in BYDL is an estimate based on general knowledge of local costs: a starting point for your own planning, not a recommendation to save, spend, borrow, invest or move. It is not live market data, and real costs change by city and over time. See the <a href="legal/#disclaimer">Financial Disclaimer</a>.</p>
       </details>
       <details>
-        <summary>How does the price estimate work?</summary>
-        <p>You answer a few questions about the life you want: country, home, car, style, daily rhythm, travel. BYDL sends that as text to an AI model that estimates realistic, itemised monthly costs for that lifestyle in that place. AI can be wrong or out of date, so treat every figure as a starting point.</p>
+        <summary>How is the estimate made?</summary>
+        <p>You answer 15 questions about the life you want. With your permission, the answers (never your name) are sent through our server to an AI service that works out the monthly costs for that life in that country. If you say no, or you are offline, the app makes a clearly labelled rough estimate on your phone. You can change this at any time under You, AI pricing.</p>
       </details>
       <details>
-        <summary>What does Premium include?</summary>
-        <p>Every line of your monthly cost estimate, a lighter version of the same plan with what to change to reach it, your life plan (a step-by-step journey and a checklist), spending tips tied to your own choices, and unlimited plans.</p>
-        <p>Choose weekly, monthly or yearly; yearly works out cheapest. Your exact price in local currency is shown by the store before you confirm.</p>
-      </details>
-      <details>
-        <summary>Is my data safe?</summary>
-        <p>The BYDL app has no user accounts, sign-in or profile. It never asks for your email, phone number or any Apple account identifier. Your answers are sent once to generate your estimate and are not stored on our server afterwards. No ad SDKs and no tracking across other apps. Full details in the <a href="legal/#privacy">Privacy Policy</a>.</p>
+        <summary>What does it cost?</summary>
+        <p>You can download BYDL, build your first plan and use the saving tools without paying. Premium is weekly, monthly or yearly, and the App Store shows the exact price in your currency before you confirm.</p>
       </details>
       <details>
         <summary>How do I cancel a subscription?</summary>
-        <p>On iPhone or iPad: Settings, your name, Subscriptions, BYDL, Cancel. Cancelling stops the next charge; you keep Premium until the end of the period you already paid for. Deleting the app does not cancel a subscription.</p>
+        <p>In the app: You, Manage subscription. Or on iPhone: Settings, your name, Subscriptions, BYDL, Cancel. Cancelling stops the next charge, and you keep Premium until the end of the period you already paid for. Deleting the app does not cancel a subscription.</p>
       </details>
       <details>
-        <summary>Which countries are supported?</summary>
-        <p>BYDL prices lifestyles in over a hundred countries across every region, with more detail added as we grow.</p>
+        <summary>Which devices does it run on?</summary>
+        <p>iPhone, with iOS 26 or later. There is no Android version yet.</p>
       </details>
       <details>
-        <summary>Türkiye'den mi kullanıyorsunuz?</summary>
+        <summary>How do I delete my data?</summary>
+        <p>In the app: You, Delete all my data. That clears your plans, log and spending list from the phone and from your iCloud copy. Nothing about your plans is kept on our server. For anything else, write to <a href="mailto:support@bydl.app">support@bydl.app</a>.</p>
+      </details>
+      <details>
+        <summary lang="tr">Türkiye'den mi kullanıyorsunuz?</summary>
         <p lang="tr">KVKK aydınlatma metni, verilerin yurt dışına aktarımı, abonelik, cayma bilgisi ve tüketici hakları Türkçe olarak <a href="legal/#tr">Türkiye için bilgilendirme</a> bölümünde.</p>
       </details>
     </div>
   </div>
 </section>
 
-<section id="legal" class="inside">
+<section id="legal">
   <div class="wrap">
     <h2>The official documents</h2>
     <p class="sec-sub">Everything that governs your use of BYDL, in plain language.</p>
@@ -365,12 +318,13 @@ footer{padding:56px 0 48px}
 <section id="support" class="closing">
   <div class="wrap grid">
     <div>
-      <h2>Talk to a human.</h2>
+      <h2>Talk to <em>a human.</em></h2>
       <p class="sec-sub">We answer every message. Privacy requests are answered within 30 days.</p>
       <a class="mail" href="mailto:support@bydl.app">support@bydl.app</a>
     </div>
-    <div>
-      <p class="small">BYDL is coming soon to the App Store. Until launch day there is nothing to sign up for and nothing to download.</p>
+    <div class="get-box">
+      <p>Ready to put a number on the life you want?</p>
+      <a class="btn" href="https://apps.apple.com/app/id6819670355"><svg aria-hidden="true"><use href="#apple"/></svg>Get BYDL on the App Store</a>
     </div>
   </div>
 </section>
@@ -380,15 +334,16 @@ footer{padding:56px 0 48px}
   <div class="wrap">
     <div class="f-top">
       <div class="f-brand">
-        <span class="wm">bydl.</span>
-        <p>Describe the life you want. See what it really costs, and how to get there.</p>
+        <a class="brand" href="./" aria-label="BYDL home"><svg class="mark" aria-hidden="true"><use href="#mark"/></svg><span class="wm">bydl</span></a>
+        <p>Describe the life you want. See what a month of it takes, and how to get there.</p>
       </div>
       <div class="f-cols">
         <div class="f-col">
-          <b>Product</b>
+          <b>App</b>
+          <a href="https://apps.apple.com/app/id6819670355">App Store</a>
           <a href="#how">How it works</a>
+          <a href="#plans">Plans</a>
           <a href="#faq">FAQ</a>
-          <a href="#support">Support</a>
         </div>
         <div class="f-col">
           <b>Legal</b>
@@ -405,6 +360,7 @@ footer{padding:56px 0 48px}
         </div>
       </div>
     </div>
+    <p class="credits">Photos in the app screens, via Wikimedia Commons, cropped and in places darkened: Lisbon by acediscovery (CC BY 4.0); country tiles by Kuba Bożanowski (CC BY 2.0), Bernard Gagnon, acediscovery and Vyacheslav Argenberg (CC BY 4.0). Apple and App Store are trademarks of Apple Inc.</p>
     <div class="f-bot">
       <span>© 2026 BYDL · Made by Galip Alp Demirel, Ankara, Türkiye</span>
       <span>All figures in BYDL are estimates, not financial advice.</span>
@@ -417,57 +373,6 @@ footer{padding:56px 0 48px}
   var h=document.querySelector('header');
   var t=function(){h.classList.toggle('scrolled',window.scrollY>12)};
   t();addEventListener('scroll',t,{passive:true});
-
-  /* Sample plans: made-up numbers that only show how the app screen looks. */
-  var CITY={
-    lisbon:{title:'Lisbon, by the water',home:1450,move:140,food:520,style:160,rest:430},
-    bali:{title:'Bali, rice fields and surf',home:900,move:180,food:380,style:120,rest:320},
-    mexico:{title:'Mexico City, near the park',home:1100,move:130,food:450,style:140,rest:380}
-  };
-  var KEYS=['home','move','food','style','rest'];
-  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var cur={home:0,move:0,food:0,style:0,rest:0};
-  var raf=0;
-  var fmt=function(n){return '$'+Math.round(n).toLocaleString('en-US')};
-  var els={};KEYS.forEach(function(k){els[k]=document.querySelector('[data-k="'+k+'"]')});
-  var totalEl=document.getElementById('total');
-
-  function paint(v){
-    var sum=0;KEYS.forEach(function(k){els[k].textContent=fmt(v[k]);sum+=Math.round(v[k])});
-    totalEl.textContent=fmt(sum);
-  }
-  function go(name){
-    var to=CITY[name],from={};KEYS.forEach(function(k){from[k]=cur[k]});
-    document.getElementById('slipTitle').textContent=to.title;
-    cancelAnimationFrame(raf);
-    if(reduce){KEYS.forEach(function(k){cur[k]=to[k]});paint(cur);return}
-    var t0=performance.now(),dur=650;
-    (function step(now){
-      var p=Math.min(1,(now-t0)/dur),e=1-Math.pow(1-p,3);
-      KEYS.forEach(function(k){cur[k]=from[k]+(to[k]-from[k])*e});
-      paint(cur);
-      if(p<1)raf=requestAnimationFrame(step);
-    })(t0);
-  }
-
-  var tabs=[].slice.call(document.querySelectorAll('.place'));
-  var panel=document.getElementById('slip');
-  function select(tab,focus){
-    tabs.forEach(function(b){var on=b===tab;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1});
-    panel.setAttribute('aria-labelledby',tab.id);
-    if(focus)tab.focus();
-    go(tab.dataset.city);
-  }
-  tabs.forEach(function(b,i){
-    b.addEventListener('click',function(){select(b,false)});
-    b.addEventListener('keydown',function(e){
-      var n=null;
-      if(e.key==='ArrowRight')n=tabs[(i+1)%tabs.length];
-      else if(e.key==='ArrowLeft')n=tabs[(i+tabs.length-1)%tabs.length];
-      if(n){e.preventDefault();select(n,true)}
-    });
-  });
-  setTimeout(function(){go('lisbon')},reduce?0:350);
 })();
 </script>
 </body></html>
