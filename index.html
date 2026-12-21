@@ -18,7 +18,7 @@
 <meta name="twitter:image" content="https://bydl.app/og-image.png">
 <link rel="canonical" href="https://bydl.app/">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" rx="22" fill="%23121216"/><path d="M24 56a26 26 0 0 1 52 0z" fill="%23E3CBA4"/><rect x="26" y="62" width="48" height="6" rx="3" fill="%23D3B68E"/><rect x="35" y="73" width="30" height="6" rx="3" fill="%23C4A27E"/></svg>'>
+<link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="24" y1="30" x2="76" y2="79"><stop offset="0" stop-color="%23FFB27D"/><stop offset=".5" stop-color="%23FF5C7A"/><stop offset="1" stop-color="%238C6BFF"/></linearGradient></defs><rect width="100" height="100" rx="22" fill="%23121216"/><path d="M24 56a26 26 0 0 1 52 0z" fill="url(%23g)"/><rect x="26" y="62" width="48" height="6" rx="3" fill="url(%23g)"/><rect x="35" y="73" width="30" height="6" rx="3" fill="url(%23g)"/></svg>'>
 <!-- Fonts are served from this site, the same two as the app: Host Grotesk and Manrope, both SIL Open Font License (licence files in /fonts). Nothing is loaded from other companies. -->
 <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window)document.documentElement.className+=' js'</script>
 <style>
@@ -27,7 +27,7 @@
 :root{
   --night:#121216;--card:#18181D;--line:#2E2D34;
   --cream:#EFE9E1;--soft:#C9C2BA;--muted:#A6A09A;--faint:#7E7A80;
-  --gold:#E3CBA4;--gold-deep:#B99470;
+  --gold:#FF5C7A;--gold-deep:#D9366B;
   --ease:cubic-bezier(.22,1,.36,1);
 }
 *{margin:0;padding:0;box-sizing:border-box}
@@ -56,7 +56,7 @@ header.scrolled{border-bottom-color:var(--line)}
 .nav a.l:hover{color:var(--cream)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:100px;
   background:var(--gold);color:var(--night);font-weight:700;font-size:16px;text-decoration:none;transition:background .18s var(--ease)}
-.btn:hover{background:#EEDCBD}
+.btn:hover{background:#FF7A93}
 .btn svg{width:18px;height:18px;flex:none}
 .nav .btn{min-height:42px;padding:0 20px;font-size:14.5px;margin-left:8px}
 @media(max-width:760px){.nav a.l{display:none}}
@@ -118,7 +118,7 @@ td.yes{color:var(--cream);font-weight:600}
 .facts li:last-child{border-bottom:1px solid var(--line)}
 .facts b{color:var(--cream);font-weight:700}
 .more{display:inline-block;margin-top:28px;color:var(--gold);font-weight:700;font-size:16px;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1.5px}
-.more:hover{color:#EEDCBD}
+.more:hover{color:#FF7A93}
 @media(max-width:860px){.private .grid{grid-template-columns:1fr;gap:36px}}
 
 /* faq */
@@ -164,13 +164,13 @@ footer{padding:60px 0 52px;border-top:1px solid var(--line)}
 /* the sun behind the hero phone and the closing call: the logo's half sun, rising */
 .hero-shot{position:relative}
 .sunrise{position:absolute;left:50%;width:132%;aspect-ratio:2/1;transform:translateX(-50%);border-radius:999px 999px 0 0;
-  background:#221F1D;pointer-events:none;z-index:0}
+  background:#2A1A21;pointer-events:none;z-index:0}
 .hero-shot .sunrise{bottom:30%}
 .hero-shot .phone,.hero-shot .caption{position:relative;z-index:1}
 .hero-shot .horizon{position:absolute;left:-16%;right:-16%;bottom:30%;height:1px;background:var(--line);z-index:0}
 .closing{position:relative;overflow:hidden}
 .closing .wrap{position:relative;z-index:1}
-.closing .sunrise{width:min(760px,120vw);bottom:0;left:72%;background:#1B1A1E}
+.closing .sunrise{width:min(760px,120vw);bottom:0;left:72%;background:#2A1A21}
 @media(max-width:900px){.hero-shot .sunrise{width:118%}.closing .sunrise{left:50%}}
 
 /* motion: only for people who have not asked their device for less of it */
@@ -215,9 +215,9 @@ footer{padding:60px 0 52px;border-top:1px solid var(--line)}
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
-    <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E9CF"/><stop offset=".55" stop-color="#E3CBA4"/><stop offset="1" stop-color="#B99470"/></linearGradient>
+    <linearGradient id="sun" gradientUnits="userSpaceOnUse" x1="6" y1="0" x2="54" y2="40"><stop offset="0" stop-color="#FFB27D"/><stop offset=".5" stop-color="#FF5C7A"/><stop offset="1" stop-color="#8C6BFF"/></linearGradient>
     <clipPath id="hz"><rect x="0" y="-4" width="60" height="26.5"/></clipPath>
-    <symbol id="mark" viewBox="0 0 60 40"><g clip-path="url(#hz)"><path class="sun-p" d="M6 22a24 24 0 0 1 48 0z" fill="url(#sun)"/></g><rect x="8" y="27" width="44" height="5" rx="2.5" fill="#D3B68E"/><rect x="17" y="35" width="26" height="5" rx="2.5" fill="#C4A27E"/></symbol>
+    <symbol id="mark" viewBox="0 0 60 40"><g clip-path="url(#hz)"><path class="sun-p" d="M6 22a24 24 0 0 1 48 0z" fill="url(#sun)"/></g><rect x="8" y="27" width="44" height="5" rx="2.5" fill="url(#sun)"/><rect x="17" y="35" width="26" height="5" rx="2.5" fill="url(#sun)"/></symbol>
     <symbol id="apple" viewBox="0 0 24 24"><path fill="currentColor" d="M17.05 12.54c.02-2.3 1.88-3.4 1.96-3.45-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.83-.81-3-.79-1.55.02-2.97.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.75 2.97-.75s1.78.75 3 .72c1.24-.02 2.02-1.12 2.78-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.41-3.65zM14.8 5.7c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.67-1.09 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.27z"/></symbol>
   </defs>
 </svg>
@@ -246,7 +246,7 @@ footer{padding:60px 0 52px;border-top:1px solid var(--line)}
     </div>
     <div class="hero-shot">
       <div class="sunrise" aria-hidden="true"></div><div class="horizon" aria-hidden="true"></div>
-      <div class="phone"><img src="img/04-result.jpg" width="640" height="1391" alt="BYDL result screen: a plan called Lisbon by the water, with a monthly estimate of 4,602 dollars." fetchpriority="high"></div>
+      <div class="phone"><img src="img/04-result.jpg" width="640" height="1391" alt="BYDL result screen: a plan called Lisbon by the water, with a monthly estimate of 4,500 dollars." fetchpriority="high"></div>
       <p class="caption">A sample plan in the app. Every figure in BYDL is an estimate, not a quote.</p>
     </div>
   </div>
@@ -297,7 +297,7 @@ footer{padding:60px 0 52px;border-top:1px solid var(--line)}
         </tbody>
       </table>
     </div>
-    <p class="price-note">Premium is an auto-renewing subscription, weekly, monthly or yearly. The App Store shows the exact price in your currency before you confirm. Cancel any time in your Apple Account settings, or in the app under You, Manage subscription. Details in the <a href="legal/#sub">Subscription Terms</a>.</p>
+    <p class="price-note">Premium is an auto-renewing subscription, monthly or yearly. The App Store shows the exact price in your currency before you confirm. Cancel any time in your Apple Account settings, or in the app under You, Manage subscription. Details in the <a href="legal/#sub">Subscription Terms</a>.</p>
   </div>
 </section>
 
@@ -331,7 +331,7 @@ footer{padding:60px 0 52px;border-top:1px solid var(--line)}
       </details>
       <details>
         <summary>What does it cost?</summary>
-        <p>You can download BYDL, build your first plan and use the saving tools without paying. Premium is weekly, monthly or yearly, and the App Store shows the exact price in your currency before you confirm.</p>
+        <p>You can download BYDL, build your first plan and use the saving tools without paying. Premium is monthly or yearly, and the App Store shows the exact price in your currency before you confirm.</p>
       </details>
       <details>
         <summary>How do I cancel a subscription?</summary>
@@ -339,7 +339,7 @@ footer{padding:60px 0 52px;border-top:1px solid var(--line)}
       </details>
       <details>
         <summary>Which devices does it run on?</summary>
-        <p>iPhone, with iOS 26 or later. There is no Android version yet.</p>
+        <p>iPhone, with iOS 26 or later. The app speaks English, German, French, Spanish, Italian, Dutch, Swedish, Portuguese (Brazil), Polish and Turkish. There is no Android version yet.</p>
       </details>
       <details>
         <summary>How do I delete my data?</summary>
