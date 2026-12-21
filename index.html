@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BYDL: See what the life you want costs</title>
-<meta name="description" content="Describe the life you want in 15 short questions. BYDL estimates what a month of it takes in the country you pick, sets a saving target and maps the way there. Now on the App Store for iPhone.">
+<meta name="description" content="Describe the life you want in 15 short questions. BYDL estimates what a month of it takes in the country you pick, sets a saving target, maps the way there and turns it into a card for your story. For iPhone, in 15 languages.">
 <meta name="theme-color" content="#121216">
 <meta name="apple-itunes-app" content="app-id=6819670355">
 <meta property="og:title" content="BYDL: See what the life you want costs">
@@ -161,13 +161,38 @@ footer{padding:60px 0 52px;border-top:1px solid var(--line)}
 .credits{margin-top:44px;color:var(--faint);font-size:12.5px;line-height:1.6;max-width:90ch}
 .f-bot{margin-top:22px;padding-top:22px;border-top:1px solid var(--line);display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap;color:var(--faint);font-size:13.5px;font-weight:500}
 
-/* the sun behind the hero phone and the closing call: the logo's half sun, rising */
-.hero-shot{position:relative}
+/* the hero: the app's own sun, half over the horizon, with two lines of light on the water,
+   and two phones in front of it the way the store screenshots stand */
+.hero-shot{position:relative;padding-bottom:8px}
+.sun{position:absolute;left:50%;bottom:20%;width:118%;transform:translateX(-50%);z-index:0;pointer-events:none;opacity:.42}
+.sun svg{display:block;width:100%;height:auto}
+.hero-shot .phones{position:relative;z-index:1;display:flex;justify-content:flex-end;align-items:flex-end}
+.hero-shot .phone{max-width:330px;width:74%;margin-left:auto}
+.hero-shot .phone.back{position:absolute;left:0;bottom:9%;width:56%;max-width:250px;transform:rotate(-5deg)}
+.hero-shot .caption{position:relative;z-index:1}
+.facts-line{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:34px;padding-top:22px;border-top:1px solid var(--line);max-width:520px;list-style:none}
+.facts-line li{color:var(--muted);font-size:14.5px;font-weight:600}
+.facts-line b{display:block;font-family:'Host Grotesk',sans-serif;font-weight:560;font-size:26px;letter-spacing:-.03em;color:var(--cream);font-variant-numeric:tabular-nums;line-height:1.1}
 .sunrise{position:absolute;left:50%;width:132%;aspect-ratio:2/1;transform:translateX(-50%);border-radius:999px 999px 0 0;
   background:#2A1A21;pointer-events:none;z-index:0}
-.hero-shot .sunrise{bottom:30%}
-.hero-shot .phone,.hero-shot .caption{position:relative;z-index:1}
-.hero-shot .horizon{position:absolute;left:-16%;right:-16%;bottom:30%;height:1px;background:var(--line);z-index:0}
+
+/* stories: the two real cards the app makes */
+.stories .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center}
+.cards{position:relative;display:flex;justify-content:center;gap:22px}
+.story{width:min(250px,44%);aspect-ratio:9/16;border-radius:22px;overflow:hidden;border:1.5px solid #3A3941;background:var(--card)}
+.story img{width:100%;height:100%;object-fit:cover}
+.story:nth-child(1){transform:rotate(-4deg) translateY(14px)}
+.story:nth-child(2){transform:rotate(3deg)}
+.share-steps{list-style:none;margin-top:34px;counter-reset:s}
+.share-steps li{counter-increment:s;display:grid;grid-template-columns:40px 1fr;gap:6px;padding:16px 0;border-top:1px solid var(--line);color:var(--soft);font-size:16.5px}
+.share-steps li:last-child{border-bottom:1px solid var(--line)}
+.share-steps li::before{content:counter(s,decimal-leading-zero);font-family:'Host Grotesk',sans-serif;font-weight:600;font-size:15px;color:var(--gold);padding-top:2px;font-variant-numeric:tabular-nums}
+.share-steps b{color:var(--cream);font-weight:700}
+@media(max-width:900px){
+  .stories .grid{grid-template-columns:1fr;gap:56px}
+  .stories .cards{order:-1}
+  .hero-shot .phone{width:70%}
+}
 .closing{position:relative;overflow:hidden}
 .closing .wrap{position:relative;z-index:1}
 .closing .sunrise{width:min(760px,120vw);bottom:0;left:72%;background:#2A1A21}
@@ -191,9 +216,18 @@ footer{padding:60px 0 52px;border-top:1px solid var(--line)}
   .hero-grid > div:first-child > :nth-child(2){animation-delay:.1s}
   .hero-grid > div:first-child > :nth-child(3){animation-delay:.2s}
   .hero-grid > div:first-child > :nth-child(4){animation-delay:.3s}
-  .hero-shot .sunrise{animation:sun-rise 2.4s var(--ease) .2s both}
-  .hero-shot .horizon{animation:draw 1.6s var(--ease) both}
-  .hero-shot .phone{animation:phone-in 1.6s var(--ease) .45s both,float 7s ease-in-out 2.2s infinite}
+  .sun .disc{animation:disc-up 2.4s var(--ease) .2s both}
+  @keyframes disc-up{from{transform:translateY(34%)}}
+  .sun .ray{transform-box:fill-box;transform-origin:center;animation:draw 1.6s var(--ease) .5s both}
+  .sun .ray + .ray{animation-delay:.7s}
+  .hero-shot .phone.front{animation:phone-in 1.6s var(--ease) .45s both,float 7s ease-in-out 2.2s infinite}
+  .hero-shot .phone.back{animation:back-in 1.6s var(--ease) .6s both}
+  @keyframes back-in{from{opacity:0;transform:rotate(-1deg) translateY(60px)}}
+  .js .story{opacity:0;transition:opacity 1s var(--ease),transform 1.2s var(--ease)}
+  .js .story:nth-child(1){transform:rotate(0) translateY(40px)}
+  .js .story:nth-child(2){transform:rotate(0) translateY(60px);transition-delay:.12s}
+  .js .story.in:nth-child(1){opacity:1;transform:rotate(-4deg) translateY(14px)}
+  .js .story.in:nth-child(2){opacity:1;transform:rotate(3deg)}
   .hero-shot .caption{animation:rise 1s var(--ease) 1.2s both}
   h1 em{background:linear-gradient(var(--gold),var(--gold)) 0 100%/100% 3px no-repeat;padding-bottom:4px;animation:underline 1.1s var(--ease) 1.1s both}
   @keyframes float{50%{transform:translateY(-10px)}}
@@ -226,6 +260,7 @@ footer{padding:60px 0 52px;border-top:1px solid var(--line)}
   <div class="wrap nav">
     <a class="brand" href="./" aria-label="BYDL home"><svg class="mark" aria-hidden="true"><use href="#mark"/></svg><span class="wm">bydl</span></a>
     <a class="l" href="#how">How it works</a>
+    <a class="l" href="#stories">Stories</a>
     <a class="l" href="#plans">Plans</a>
     <a class="l" href="#faq">FAQ</a>
     <a class="btn" href="https://apps.apple.com/app/id6819670355">App Store</a>
@@ -236,17 +271,25 @@ footer{padding:60px 0 52px;border-top:1px solid var(--line)}
 <div class="hero">
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow">Now on the App Store for iPhone</span>
+      <span class="eyebrow">For iPhone, in 15 languages</span>
       <h1>See what the life you want <em>costs.</em></h1>
       <p class="lede">Fifteen short questions about the life you are working toward. BYDL estimates what a month of it takes in the country you pick, sets a monthly saving target and maps the way there.</p>
       <div class="cta-row">
         <a class="btn" href="https://apps.apple.com/app/id6819670355"><svg aria-hidden="true"><use href="#apple"/></svg>Get BYDL on the App Store</a>
         <span class="cta-note">About two minutes. No account.</span>
       </div>
+      <ul class="facts-line" aria-label="BYDL in numbers">
+        <li><b>117</b>countries</li>
+        <li><b>15</b>languages</li>
+        <li><b>15</b>questions</li>
+      </ul>
     </div>
     <div class="hero-shot">
-      <div class="sunrise" aria-hidden="true"></div><div class="horizon" aria-hidden="true"></div>
-      <div class="phone"><img src="img/04-result.jpg" width="640" height="1391" alt="BYDL result screen: a plan called Lisbon by the water, with a monthly estimate of 4,500 dollars." fetchpriority="high"></div>
+      <div class="sun" aria-hidden="true"><svg viewBox="0 0 472 400"><defs><linearGradient id="hs" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="472" y2="400"><stop offset="0" stop-color="#FFB27D"/><stop offset=".5" stop-color="#FF5C7A"/><stop offset="1" stop-color="#8C6BFF"/></linearGradient><clipPath id="hz2"><rect x="0" y="0" width="472" height="236"/></clipPath></defs><g clip-path="url(#hz2)"><circle class="disc" cx="236" cy="236" r="236" fill="url(#hs)" opacity=".9"/></g><rect class="ray" x="24" y="258" width="424" height="40" rx="20" fill="url(#hs)" opacity=".9"/><rect class="ray" x="102" y="340" width="268" height="40" rx="20" fill="url(#hs)" opacity=".9"/></svg></div>
+      <div class="phones">
+        <div class="phone back"><img src="img/05-home.jpg?v=4" width="640" height="1391" alt="" fetchpriority="high"></div>
+        <div class="phone front"><img src="img/04-result.jpg?v=4" width="640" height="1391" alt="BYDL result screen: a plan called Lisbon by the water, with a monthly estimate of 4,500 dollars." fetchpriority="high"></div>
+      </div>
       <p class="caption">A sample plan in the app. Every figure in BYDL is an estimate, not a quote.</p>
     </div>
   </div>
@@ -261,35 +304,54 @@ footer{padding:60px 0 52px;border-top:1px solid var(--line)}
         <span class="n">01</span>
         <h3>Pick the place</h3>
         <p>Choose from 117 countries. The same life can cost several times more in one country than in another.</p>
-        <div class="phone"><img src="img/02-country.jpg" width="640" height="1391" alt="Question screen: Where do you want to live? with photo tiles for Spain, Italy, France, Portugal and more." loading="lazy"></div>
+        <div class="phone"><img src="img/02-country.jpg?v=4" width="640" height="1391" alt="Question screen: Where do you want to live? with photo tiles for Spain, Italy, France, Portugal and more." loading="lazy"></div>
       </li>
       <li>
         <span class="n">02</span>
         <h3>Describe the life</h3>
         <p>Your home, the view outside, how you get around, what you wear, how you spend your days, how often you travel.</p>
-        <div class="phone"><img src="img/03-home-type.jpg" width="640" height="1391" alt="Question screen: What kind of home do you want? with options from a small bright flat to a big estate." loading="lazy"></div>
+        <div class="phone"><img src="img/03-home-type.jpg?v=4" width="640" height="1391" alt="Question screen: What kind of home do you want? with options from a small bright flat to a big estate." loading="lazy"></div>
       </li>
       <li>
         <span class="n">03</span>
         <h3>Save toward it</h3>
         <p>A monthly target set from your plan. Log what you put aside and what you spend, and keep a daily streak.</p>
-        <div class="phone"><img src="img/05-home.jpg" width="640" height="1391" alt="Home screen for a Portugal plan: 225 dollars put aside of a 450 dollar monthly target, with Put aside and Spent buttons." loading="lazy"></div>
+        <div class="phone"><img src="img/05-home.jpg?v=4" width="640" height="1391" alt="Home screen for a Portugal plan: 225 dollars put aside of a 450 dollar monthly target, with Put aside and Spent buttons." loading="lazy"></div>
       </li>
     </ol>
   </div>
 </section>
 
+<section id="stories" class="stories">
+  <div class="wrap grid">
+    <div>
+      <h2>Put the life <em>on your story.</em></h2>
+      <p class="sec-sub">Every plan makes a card for your Instagram story: the life you are working toward and what a month of it costs, or how much of it you have already saved. Free for everyone.</p>
+      <ol class="share-steps">
+        <li><span><b>Pick a card.</b> The life, with its photo and monthly cost, or your progress, with the sun rising as you save.</span></li>
+        <li><span><b>Choose what shows.</b> One switch hides your amounts. Your name never appears on a card.</span></li>
+        <li><span><b>Send it.</b> Straight to an Instagram story, or anywhere else from the share sheet. The card is made on your phone and never passes through us.</span></li>
+      </ol>
+    </div>
+    <div class="cards">
+      <div class="story"><img src="img/story-life.jpg?v=4" width="540" height="960" alt="Story card: Lisbon by the water, this life costs 4,500 dollars a month, with a photo of Lisbon and bydl.app at the bottom." loading="lazy"></div>
+      <div class="story"><img src="img/story-progress.jpg?v=4" width="540" height="960" alt="Story card: saving toward Lisbon by the water, 225 dollars put aside, with the BYDL sun and a progress bar." loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
 <section id="plans">
   <div class="wrap">
-    <h2>Start with one plan. <em>Go deeper</em> with Premium.</h2>
-    <p class="sec-sub">You can build your first plan and use the saving tools without a subscription.</p>
+    <h2>Start free. <em>Go deeper</em> with Premium.</h2>
+    <p class="sec-sub">You can build your first plans, share them and use the saving tools without a subscription.</p>
     <div class="table-wrap">
       <table>
         <thead><tr><th scope="col">What you get</th><th scope="col">Without a subscription</th><th scope="col" class="prem">BYDL Premium</th></tr></thead>
         <tbody>
-          <tr><th scope="row">A plan and its estimated monthly total</th><td class="yes">One plan</td><td class="yes">Unlimited plans, side by side</td></tr>
+          <tr><th scope="row">Plans and their estimated monthly totals</th><td class="yes">A limited number</td><td class="yes">Unlimited plans, side by side</td></tr>
           <tr><th scope="row">Monthly saving target</th><td class="yes">Included</td><td class="yes">Included</td></tr>
           <tr><th scope="row">Daily log, spending list and streak</th><td class="yes">Included</td><td class="yes">Included</td></tr>
+          <tr><th scope="row">Story cards for Instagram and the share sheet</th><td class="yes">Included</td><td class="yes">Included</td></tr>
           <tr><th scope="row">Every line of the monthly estimate</th><td>Not included</td><td class="yes">Included</td></tr>
           <tr><th scope="row">A lighter version of the same life, and what to change</th><td>Not included</td><td class="yes">Included</td></tr>
           <tr><th scope="row">Your life plan: a step-by-step path and a checklist</th><td>Not included</td><td class="yes">Included</td></tr>
@@ -312,6 +374,7 @@ footer{padding:60px 0 52px;border-top:1px solid var(--line)}
       <li><b>You decide on AI pricing.</b> Before the first estimate the app asks you. Say yes and your answers, never your name, go to an AI service that works out the costs. Say no and the app makes a rougher estimate on your phone.</li>
       <li><b>Nothing kept on our server.</b> Your answers are used for one request and not stored afterwards. The AI provider may keep them for up to 30 days.</li>
       <li><b>Your plans live on your phone</b> and in your own iCloud. You can delete everything in the app under You.</li>
+      <li><b>Story cards are made on your phone.</b> The image goes only where you send it, never through our server, and never carries your name.</li>
       <li><b>No ads in the app, no tracking with your advertising ID.</b> BYDL never asks for tracking permission. To measure its own ads on Facebook and Instagram, it tells Meta when the app is opened, a first plan is built and Premium is bought. Your answers never go to Meta, and nothing more is sent once an age under 16 is given.</li>
     </ul>
   </div>
@@ -331,7 +394,11 @@ footer{padding:60px 0 52px;border-top:1px solid var(--line)}
       </details>
       <details>
         <summary>What does it cost?</summary>
-        <p>You can download BYDL, build your first plan and use the saving tools without paying. Premium is monthly or yearly, and the App Store shows the exact price in your currency before you confirm.</p>
+        <p>You can download BYDL, build your first plans, share story cards and use the saving tools without paying. Premium is monthly or yearly, and the App Store shows the exact price in your currency before you confirm.</p>
+      </details>
+      <details>
+        <summary>Can I share my plan?</summary>
+        <p>Yes. Open a plan, or tap the card on Home, and pick a story card: the life priced, or your progress. It opens straight in Instagram's story editor, or goes anywhere else through the share sheet. Sharing is free and is not offered to users under 18.</p>
       </details>
       <details>
         <summary>How do I cancel a subscription?</summary>
@@ -339,7 +406,7 @@ footer{padding:60px 0 52px;border-top:1px solid var(--line)}
       </details>
       <details>
         <summary>Which devices does it run on?</summary>
-        <p>iPhone, with iOS 26 or later. The app speaks English, German, French, Spanish, Italian, Dutch, Swedish, Portuguese (Brazil), Polish and Turkish. There is no Android version yet.</p>
+        <p>iPhone, with iOS 26 or later. The app speaks 15 languages: English, German, French, Spanish, Italian, Dutch, Swedish, Portuguese (Brazil), Polish, Turkish, Greek, Arabic, Japanese, Korean and Traditional Chinese. There is no Android version yet.</p>
       </details>
       <details>
         <summary>How do I delete my data?</summary>
@@ -414,7 +481,7 @@ footer{padding:60px 0 52px;border-top:1px solid var(--line)}
         </div>
       </div>
     </div>
-    <p class="credits">Photos in the app screens, via Wikimedia Commons, cropped and in places darkened: Lisbon by acediscovery (CC BY 4.0); country tiles by Kuba Bożanowski (CC BY 2.0), Bernard Gagnon, acediscovery and Vyacheslav Argenberg (CC BY 4.0). Apple and App Store are trademarks of Apple Inc.</p>
+    <p class="credits">Photos in the app screens, via Wikimedia Commons, cropped and in places darkened: Lisbon by acediscovery (CC BY 4.0); country tiles by Kuba Bożanowski (CC BY 2.0), Bernard Gagnon, acediscovery and Vyacheslav Argenberg (CC BY 4.0). Apple and App Store are trademarks of Apple Inc. Instagram is a trademark of Meta Platforms, Inc.</p>
     <div class="f-bot">
       <span>© 2026 BYDL · Made by Galip Alp Demirel, Ankara, Türkiye</span>
       <span>All figures in BYDL are estimates, not financial advice.</span>
@@ -435,6 +502,7 @@ footer{padding:60px 0 52px;border-top:1px solid var(--line)}
     ['section h2, section .sec-sub, .price-note, .more',0,.08],
     ['tbody tr',0,.06],
     ['.facts li',.1,.08],
+    ['.share-steps li',.1,.08],
     ['.faq details',0,.05],
     ['.docs a',0,.05],
     ['.mail, .get-box',.1,.12]
@@ -460,7 +528,7 @@ footer{padding:60px 0 52px;border-top:1px solid var(--line)}
       io.unobserve(e.target);
     });
   },{rootMargin:'0px 0px -8% 0px',threshold:.12});
-  var all=$('.rv, .closing .sunrise');
+  var all=$('.rv, .closing .sunrise, .story');
   all.forEach(function(el){io.observe(el)});
   // a fast scroll or a jump to #faq can pass an item without the observer seeing it: show anything above the fold line
   var pending=false;
